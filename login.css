@@ -1,0 +1,115 @@
+/* ===================================
+// File: login.css (Login CSS)
+// =================================== */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #F2F4F7;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.main .logo-main2 {
+    color: rgb(86, 90, 221);
+    /* Adjusted position for better centering logic */
+    margin-right: 150px; 
+    margin-top: -100px; /* Aligned with .first margin-top */
+    letter-spacing: 2px;
+    font-size: 36px;
+    background: none; /* Ensure logo background is clean */
+}
+
+.main .logo-main2:hover {
+    color: #42B72A;
+}
+
+.first {
+    margin-right: 100px;
+    margin-top: -100px;
+    background: none;
+}
+
+.second {
+    width: 450px;
+    height: 350px;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+    /* Removed margin-right to center better */
+}
+
+form {
+    margin: 0;
+    padding: 0;
+    background-color: white;
+}
+.world {
+    margin: 25px;
+}
+.jack, .jones { /* Combined styling for both inputs */
+    padding: 10px;
+    width: 400px;
+    height: 25px;
+    border-radius: 5px;
+    border: 1px solid grey;
+    background-color: white; /* Ensure input background is white */
+}
+.jack::placeholder, .jones::placeholder {
+    font-size: 18px;
+    font-weight: 10;
+    color: rgb(179, 179, 179);
+}
+.tac {
+    padding: 10px;
+    width: 420px;
+    height: 45px;
+    border-radius: 10px;
+    border: none; /* Removed border */
+    font-size: 20px;
+    background-color: #0866ff;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.tac:hover {
+    background-color: #0654e0;
+}
+a {
+    display: flex;
+    justify-content: center;
+    color: #0866ff;
+    text-decoration: none;
+    background: none;
+}
+a:hover{
+    text-decoration: underline;
+}
+.mini {
+    display: flex;
+    justify-content: center;
+    background: none;
+}
+.toe {
+    width: 200px;
+    height: 50px;
+    font-size: large;
+    border-radius: 10px;
+    border: none;
+    background-color: #42B72A;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.toe:hover {
+    background-color: #3b9e24;
+}
